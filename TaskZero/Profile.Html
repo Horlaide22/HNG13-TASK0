@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="Profile.css" />
+  </head>
+  <body>
+    <article data-testid="test-profile" class="profile">
+      <figure class="avatar">
+        <img
+          src="img.jpg"
+          alt="profile photo of Bashir Sekinat"
+          data-testid="test-user-avatar"
+        />
+      </figure>
+
+      <div class="profile-content">
+        <h2 data-testid="test-user-bio">Bashir Sekinat</h2>
+        <p data-testid="test-user-bio">
+          Hello, I’m a frontend developer passionate about building beautiful
+          and functional user experiences.
+        </p>
+        <p class="time">
+          time: <span data-testid="test-user-time" id="user-time"></span>
+        </p>
+        <ul data-testid="test-user-social-links" class="social-links">
+          <li>
+            <a href="https://github.com/Horlaide22" target="_blank" data-testid="test-user-social-twitter">GitHub</a>
+          </li>
+          <li>
+            <a href="https://x.com/Tranquilit715" target="_blank" data-testid="test-user-social-twitter">Twitter</a>
+          </li>
+          <li>
+            <a
+              href="https://www.linkedin.com/in/sekinat-bashir-b01464219/"
+              target="_blank" data-testid="test-user-social-linkedin"
+              >LinkedIn</a
+            >
+          </li>
+        </ul>
+        <section data-testid="test-user-hobbies">
+            <h3>Hobbies</h3>
+            <ul>
+                <li>adventure</li>
+                <li>Reading </li>
+              <li>coding</li>
+            </ul>
+        </section>
+        <section data-testid="test-user-dislikes">
+            <h3>Dislikes</h3>
+            <ul>
+                <li>Disorganization</li>
+                <li>Noise</li>
+                <li>Procrastination</li>
+            </ul>
+        </section>
+      </div>
+    </article>
+  </body>
+  <script src="profile.js"></script>
+</html>
